@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "tab": "CSPM",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "type": "donut",
+          "visible": true,
+          "segments": [
+            { "label": "Connected", "value": 2, "color": "#5578ff" },
+            { "label": "Not Connected", "value": 2, "color": "#cfdcff" }
+          ]
+        },
+        {
+          "id": "risk-assessment",
+          "name": "Cloud Account Risk Assessment",
+          "type": "donut",
+          "visible": true,
+          "segments": [
+            { "label": "Failed", "value": 1689, "color": "#b91c1c" },
+            { "label": "Warning", "value": 681, "color": "#f5c518" },
+            { "label": "Not Available", "value": 36, "color": "#c3c9d4" },
+            { "label": "Passed", "value": 7253, "color": "#16a34a" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "tab": "CWPP",
+      "widgets": [
+        { "id": "namespace-alerts", "name": "Top 5 Namespace Specific Alerts", "type": "empty", "visible": true },
+        { "id": "workload-alerts", "name": "Workload Alerts", "type": "empty", "visible": true }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "tab": "Image",
+      "widgets": [
+        {
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "type": "bar",
+          "visible": true,
+          "total": 1470,
+          "unit": "Total Vulnerabilities",
+          "segments": [
+            { "label": "Critical", "value": 9, "color": "#7f1d1d" },
+            { "label": "High", "value": 150, "color": "#c62a1c" },
+            { "label": "Medium", "value": 800, "color": "#e8912d" },
+            { "label": "Low", "value": 500, "color": "#f3c63f" },
+            { "label": "Unknown", "value": 11, "color": "#a8adb8" }
+          ]
+        },
+        {
+          "id": "image-issues",
+          "name": "Image Security Issues",
+          "type": "bar",
+          "visible": true,
+          "total": 2,
+          "unit": "Total Images",
+          "segments": [
+            { "label": "Critical", "value": 2, "color": "#7f1d1d" },
+            { "label": "High", "value": 2, "color": "#c62a1c" },
+            { "label": "Medium", "value": 2, "color": "#e8912d" },
+            { "label": "Low", "value": 1, "color": "#f3c63f" },
+            { "label": "Unknown", "value": 1, "color": "#a8adb8" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "name": "Ticket Dashboard",
+      "tab": "Ticket",
+      "widgets": [
+        {
+          "id": "open-tickets",
+          "name": "Open Tickets",
+          "type": "text",
+          "visible": false,
+          "text": "Sample text: 4 tickets are waiting for review."
+        },
+        {
+          "id": "ticket-ageing",
+          "name": "Ticket Ageing",
+          "type": "text",
+          "visible": false,
+          "text": "Sample text: most tickets close within 3 days."
+        }
+      ]
+    }
+  ]
+}
