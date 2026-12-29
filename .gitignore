@@ -25,3 +25,5 @@ Thumbs.db
 .taste-skill/
 .playwright-cli/
 *.zip
+
+.vercel
